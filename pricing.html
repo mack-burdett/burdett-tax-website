@@ -44,7 +44,15 @@ section.band.paper{background:var(--paper)}
 .band .lede{margin-top:.7rem;color:var(--slate);font-size:1.0625rem;max-width:40rem}
 
 .cards{display:grid;gap:1rem;margin-top:2rem}
-@media(min-width:56rem){.cards{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:56rem){.cards{grid-template-columns:repeat(2,1fr)}}
+.after{margin-top:1rem;display:grid;gap:1rem;padding:1.5rem;border:1px solid #cfd6df;border-radius:1rem;background:#eef1f5}
+@media(min-width:56rem){.after{grid-template-columns:1.1fr 1fr 1fr;align-items:center;gap:2rem}}
+.after .eyebrow{color:var(--brass-deep)}
+.after h3{margin-top:.35rem;font-size:1.125rem}
+.after .item{display:grid;gap:.25rem;align-content:start;align-self:stretch;padding:1.1rem 1.2rem;background:#fff;border:1px solid var(--line);border-radius:.75rem}
+.after .item strong{font-size:1.5rem;font-weight:800;letter-spacing:-.02em}
+.after .item strong small{font-size:.9375rem;font-weight:500;color:var(--slate);letter-spacing:0}
+.after .item p{color:var(--slate);font-size:.9375rem}
 .card{display:flex;flex-direction:column;gap:.9rem;padding:1.6rem 1.5rem;background:#fff;border:1px solid var(--line);border-radius:1rem}
 .card.feature{background:var(--navy);color:#fff;border-color:var(--navy)}
 .card .tag{align-self:flex-start;font-size:.75rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--brass-deep);background:#fbf3e2;border-radius:2rem;padding:.25rem .65rem}
@@ -62,6 +70,10 @@ section.band.paper{background:var(--paper)}
 .card.feature .alt{border-color:var(--line-dark);color:var(--mist)}
 .alt strong{color:var(--navy)}
 .card.feature .alt strong{color:#fff}
+.card .go{display:block;margin-top:.4rem;padding:.85rem 1.25rem;font-weight:600;text-align:center;text-decoration:none;border-radius:.65rem;background:var(--navy);color:#fff}
+.card .go:hover{background:var(--navy-up)}
+.card.feature .go{background:var(--brass);color:var(--navy)}
+.card.feature .go:hover{background:#e9c988}
 
 .rows{margin-top:1.75rem;display:grid;border-top:1px solid var(--line)}
 .row{display:grid;grid-template-columns:1fr auto;gap:.25rem 1.5rem;padding:1.05rem 0;border-bottom:1px solid var(--line)}
@@ -123,7 +135,7 @@ footer p{max-width:52rem}
     <div class="cards">
 
       <article class="card">
-        <span class="tag">Every year</span>
+        <span class="tag">Step 1 · Every year</span>
         <h3>Your US return</h3>
         <p class="amount">$750 <small>starting price</small></p>
         <p class="what">The federal return for an American living abroad.</p>
@@ -132,34 +144,39 @@ footer p{max-width:52rem}
           <li>Your FBAR, up to five foreign accounts</li>
           <li>A summary of what was filed and why</li>
         </ul>
+        <p class="alt">The price rises with foreign funds, a foreign company, more than five accounts or a second state. You'll see each one in your quote.</p>
+        <a class="go" href="index.html#abroad">Start with your return &rarr;</a>
       </article>
 
       <article class="card feature">
-        <span class="tag">Plan ahead</span>
+        <span class="tag">Step 2 · Add-on</span>
         <h3>Your tax strategy plan</h3>
-        <p class="amount">$950 <small>with your return</small></p>
+        <p class="amount">+$950 <small>added to your return</small></p>
         <p class="what">A live session on your own figures: what a move, a raise, a pension or a sale does to your US tax over the next several years.</p>
         <ul>
           <li>A working session on your plan, with every option side by side</li>
           <li>A written plan to keep, with the figures behind it</li>
           <li>Built on the return already in hand, so it costs less with one</li>
         </ul>
-        <p class="alt">On its own, from an intake call and a payslip: <strong>$1,250</strong></p>
+        <p class="alt">Your return and plan together: <strong>from $1,700</strong>. The plan on its own, without a return: <strong>$1,250</strong>.</p>
+        <a class="go" href="index.html#abroad-plan">Add a strategy plan &rarr;</a>
       </article>
 
-      <article class="card">
-        <span class="tag">Year round</span>
-        <h3>Plan retainer</h3>
-        <p class="amount">$750 <small>a year</small></p>
-        <p class="what">For clients who have a plan. It keeps it current after the day it's written.</p>
-        <ul>
-          <li>Your plan checked against new law as it's published</li>
-          <li>Rolled forward each year on your actual figures</li>
-          <li>Questions answered in your own numbers, not in general terms</li>
-        </ul>
-        <p class="alt">One refresh without the retainer: <strong>$450</strong></p>
-      </article>
+    </div>
 
+    <div class="after">
+      <div>
+        <p class="eyebrow">After your plan is built</p>
+        <h3>Keep it current as the law and your life change.</h3>
+      </div>
+      <div class="item">
+        <strong>$750 <small>a year</small></strong>
+        <p><b>Plan retainer.</b> Your plan checked against new law as it's published, rolled forward each year on your actual figures, and your questions answered in your own numbers.</p>
+      </div>
+      <div class="item">
+        <strong>$450 <small>once</small></strong>
+        <p><b>One refresh.</b> No retainer: your plan rolled forward once, or one life event re-modelled.</p>
+      </div>
     </div>
   </div>
 </section>

@@ -212,6 +212,7 @@ footer p{max-width:52rem}
         <div class="opts">
           <a class="opt" href="#abroad-simple"><strong>Just handle it</strong><span>A salary and a few accounts. I’d rather not think about it.</span></a>
           <a class="opt" href="#abroad-complex"><strong>I’m behind, or it’s complicated</strong><span>Missed years, self-employment, a rental, a foreign company, funds or pensions.</span></a>
+          <a class="opt" href="#abroad-plan"><strong>Plan what’s next</strong><span>A move, a raise, a pension or a sale: what it does to your US tax, years ahead.</span></a>
         </div>
         <a class="quiet" href="#abroad-later">Not ready yet? Get my short checklist</a>
       </div>
@@ -346,6 +347,11 @@ footer p{max-width:52rem}
     'abroad-complex': {
       back:'abroad', title:"Let’s get you straight.", price:'From $1,450. Catch-up from $5,550.', promise:QUOTE,
       country:true, ask:[['Tap what applies', ['Behind on returns', 'Self-employed', 'Rental', 'Foreign company', 'Funds or pension', 'Something else'], true]]
+    },
+    'abroad-plan': {
+      back:'abroad', title:"Let’s plan what’s next.", price:'+$950 with your return. $1,250 on its own.', promise:QUOTE,
+      country:true, ask:[['You’d like', ['My return and a plan', 'Just the plan']],
+                         ['What’s changing?', ['A move', 'A new job or raise', 'A pension', 'Selling something', 'Something else'], true]]
     },
     'business-filings': {
       back:'business', title:"Let’s take it off your plate.", price:'Starting at $2,000, federal and one state', promise:QUOTE,
