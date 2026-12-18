@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pricing | Burdett Tax &amp; Accounting</title>
+<meta name="description" content="Fixed fees, quoted in writing before any work begins. US returns for Americans abroad from $750, tax planning from $950, catch-up filing and business returns.">
+<meta name="theme-color" content="#0a1628">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0a1628; --navy-up:#14263f; --line-dark:#2b3f5c;
+  --brass:#dcb56b; --brass-deep:#7d5f22;
+  --mist:#b9c5d6; --slate:#4a5a70; --line:#dfe4ea; --paper:#f6f7f9;
+  --sans:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --gut:1.25rem;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--navy);font:400 1rem/1.5 var(--sans);-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul{margin:0}
+h1,h2{font-weight:800;letter-spacing:-.025em;line-height:1.05;text-wrap:balance}
+h3{font-weight:600;line-height:1.2}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+.wrap{max-width:72rem;margin:0 auto;padding-left:var(--gut);padding-right:var(--gut)}
+
+
+header{background:var(--navy);color:#fff}
+.bar{display:flex;justify-content:space-between;align-items:center;padding-top:1.1rem;padding-bottom:1.1rem;font-size:.9375rem}
+.bar img{display:block;width:clamp(8.5rem,12vw,11rem);height:auto}
+.bar a.back{color:var(--mist);text-decoration:none;font-weight:500}
+.bar a.back:hover{color:#fff}
+.hero{padding-top:2.5rem;padding-bottom:3.5rem}
+.eyebrow{color:var(--brass);font-weight:600;font-size:.875rem;letter-spacing:.08em;text-transform:uppercase}
+.hero h1{margin-top:.8rem;font-size:clamp(2.3rem,7vw,4.25rem);max-width:46rem}
+.hero p{margin-top:1.1rem;color:var(--mist);font-size:1.125rem;max-width:38rem}
+
+section.band{padding-top:3.5rem;padding-bottom:3.5rem}
+section.band.paper{background:var(--paper)}
+.band h2{font-size:clamp(1.75rem,4.4vw,2.6rem)}
+.band .lede{margin-top:.7rem;color:var(--slate);font-size:1.0625rem;max-width:40rem}
+
+.cards{display:grid;gap:1rem;margin-top:2rem}
+@media(min-width:56rem){.cards{grid-template-columns:repeat(3,1fr)}}
+.card{display:flex;flex-direction:column;gap:.9rem;padding:1.6rem 1.5rem;background:#fff;border:1px solid var(--line);border-radius:1rem}
+.card.feature{background:var(--navy);color:#fff;border-color:var(--navy)}
+.card .tag{align-self:flex-start;font-size:.75rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--brass-deep);background:#fbf3e2;border-radius:2rem;padding:.25rem .65rem}
+.card.feature .tag{color:var(--navy);background:var(--brass)}
+.card h3{font-size:1.25rem}
+.amount{font-size:2.4rem;font-weight:800;letter-spacing:-.03em;line-height:1}
+.amount small{font-size:1rem;font-weight:500;letter-spacing:0;color:var(--slate)}
+.card.feature .amount small{color:var(--mist)}
+.card p.what{color:var(--slate);font-size:.9375rem}
+.card.feature p.what{color:var(--mist)}
+.card ul{padding-left:1.1rem;display:grid;gap:.35rem;font-size:.9375rem}
+.card ul li::marker{color:var(--brass-deep)}
+.card.feature ul li::marker{color:var(--brass)}
+.alt{margin-top:auto;padding-top:.9rem;border-top:1px solid var(--line);font-size:.9375rem;color:var(--slate)}
+.card.feature .alt{border-color:var(--line-dark);color:var(--mist)}
+.alt strong{color:var(--navy)}
+.card.feature .alt strong{color:#fff}
+
+.rows{margin-top:1.75rem;display:grid;border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:1fr auto;gap:.25rem 1.5rem;padding:1.05rem 0;border-bottom:1px solid var(--line)}
+.row h3{font-size:1.0625rem}
+.row p{grid-column:1;color:var(--slate);font-size:.9375rem;max-width:40rem}
+.row .fee{grid-column:2;grid-row:1/span 2;align-self:center;font-weight:800;font-size:1.25rem;white-space:nowrap}
+.row .fee small{display:block;font-size:.8125rem;font-weight:500;color:var(--slate);text-align:right}
+
+.two{display:grid;gap:2.5rem;margin-top:2rem}
+@media(min-width:56rem){.two{grid-template-columns:1fr 1fr;gap:4rem}}
+.list{margin-top:1rem;padding-left:1.1rem;display:grid;gap:.5rem;color:var(--slate)}
+.list li::marker{color:var(--brass-deep)}
+.steps{counter-reset:s;margin-top:1rem;display:grid;gap:1rem;list-style:none;padding:0}
+.steps li{counter-increment:s;display:grid;grid-template-columns:2rem 1fr;gap:.75rem;color:var(--slate)}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:2rem;height:2rem;border-radius:50%;background:var(--navy);color:var(--brass);font-weight:700;font-size:.9375rem}
+.steps strong{color:var(--navy)}
+
+details{border-bottom:1px solid var(--line);padding:1rem 0}
+details:first-of-type{border-top:1px solid var(--line);margin-top:1.5rem}
+summary{cursor:pointer;font-weight:600;font-size:1.0625rem;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brass-deep);font-size:1.35rem;line-height:1}
+details[open] summary::after{content:"\2212"}
+details p{margin-top:.6rem;color:var(--slate);max-width:44rem}
+
+.cta{background:var(--navy);color:#fff;padding-top:3.5rem;padding-bottom:3.5rem}
+.cta .wrap{display:grid;gap:1.5rem;align-items:center}
+@media(min-width:56rem){.cta .wrap{grid-template-columns:1fr auto}}
+.cta h2{font-size:clamp(1.75rem,4.4vw,2.6rem)}
+.cta p{margin-top:.6rem;color:var(--mist)}
+.btn{display:inline-block;padding:.95rem 1.75rem;font:600 1.0625rem/1.2 var(--sans);text-decoration:none;color:var(--navy);background:var(--brass);border-radius:.75rem}
+.btn:hover{background:#e9c988}
+
+footer{background:var(--navy);color:var(--mist);font-size:.875rem;border-top:1px solid var(--line-dark)}
+footer .wrap{display:grid;gap:.8rem;padding-top:1.75rem;padding-bottom:2.25rem}
+footer p{max-width:52rem}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a href="index.html"><img src="/assets/wordmark-on-navy-B4eogA5S.svg" alt="Burdett Tax &amp; Accounting" width="1486" height="397"></a>
+    <a class="back" href="index.html#start">Get a quote &rarr;</a>
+  </div>
+  <div class="wrap hero">
+    <p class="eyebrow">Pricing · 2026–27 filing season</p>
+    <h1>Fixed fees, in writing, before any work begins.</h1>
+    <p>No hourly meter and no surprise invoice. You see the price after a short questionnaire, and it's confirmed once your documents arrive.</p>
+  </div>
+</header>
+
+<main>
+
+<section class="band" aria-labelledby="abroad">
+  <div class="wrap">
+    <h2 id="abroad">Americans abroad</h2>
+    <p class="lede">Your US return every year, and a plan for the years ahead.</p>
+    <div class="cards">
+
+      <article class="card">
+        <span class="tag">Every year</span>
+        <h3>Your US return</h3>
+        <p class="amount">$750 <small>starting price</small></p>
+        <p class="what">The federal return for an American living abroad.</p>
+        <ul>
+          <li>Form 1040, with the foreign earned income exclusion or the foreign tax credit, whichever leaves you better off</li>
+          <li>Your FBAR, up to five foreign accounts</li>
+          <li>A summary of what was filed and why</li>
+        </ul>
+      </article>
+
+      <article class="card feature">
+        <span class="tag">Plan ahead</span>
+        <h3>Your tax strategy plan</h3>
+        <p class="amount">$950 <small>with your return</small></p>
+        <p class="what">A live session on your own figures: what a move, a raise, a pension or a sale does to your US tax over the next several years.</p>
+        <ul>
+          <li>A working session on your plan, with every option side by side</li>
+          <li>A written plan to keep, with the figures behind it</li>
+          <li>Built on the return already in hand, so it costs less with one</li>
+        </ul>
+        <p class="alt">On its own, from an intake call and a payslip: <strong>$1,250</strong></p>
+      </article>
+
+      <article class="card">
+        <span class="tag">Year round</span>
+        <h3>Plan retainer</h3>
+        <p class="amount">$750 <small>a year</small></p>
+        <p class="what">For clients who have a plan. It keeps it current after the day it's written.</p>
+        <ul>
+          <li>Your plan checked against new law as it's published</li>
+          <li>Rolled forward each year on your actual figures</li>
+          <li>Questions answered in your own numbers, not in general terms</li>
+        </ul>
+        <p class="alt">One refresh without the retainer: <strong>$450</strong></p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="band paper" aria-labelledby="catchup">
+  <div class="wrap">
+    <h2 id="catchup">Behind on filing, or running a business</h2>
+    <p class="lede">Each quoted as a fixed fee. These are where the fee starts.</p>
+    <div class="rows">
+      <div class="row">
+        <h3>Catch-up filing under the Streamlined procedures</h3>
+        <p>Three years of returns, six years of FBARs, and the certification with its statement of facts, prepared for you to sign.</p>
+        <p class="fee">$5,550 <small>starting price</small></p>
+      </div>
+      <div class="row">
+        <h3>S corporation or partnership return</h3>
+        <p>Form 1120-S or 1065, with the owners' Schedules K-1. Each state return for the company is $500.</p>
+        <p class="fee">$1,500 <small>starting price</small></p>
+      </div>
+      <div class="row">
+        <h3>C corporation return</h3>
+        <p>Form 1120. Each state return for the company is $500.</p>
+        <p class="fee">$1,850 <small>starting price</small></p>
+      </div>
+      <div class="row">
+        <h3>Year-round advisory for a business</h3>
+        <p>A finance lead without the hire. Sized to your business after a call.</p>
+        <p class="fee">Retainer <small>quoted after a call</small></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="how">
+  <div class="wrap">
+    <div class="two">
+      <div>
+        <h2 id="how">How the quote works</h2>
+        <ol class="steps">
+          <li><span><strong>Answer a few questions.</strong> Where you live, what you own, what changed this year. You see the starting price straight away.</span></li>
+          <li><span><strong>Get a fixed quote.</strong> In writing, in an engagement letter you sign before any work begins.</span></li>
+          <li><span><strong>Send your documents.</strong> The fee is confirmed against them. It only reopens if they show something the quote didn't cover, or come in more than 10% above it, and never without your agreement.</span></li>
+        </ol>
+      </div>
+      <div>
+        <h2>Added to the quote when they apply</h2>
+        <ul class="list">
+          <li>Foreign funds and pensions that count as funds</li>
+          <li>A foreign company or partnership you own</li>
+          <li>More than five foreign accounts</li>
+          <li>Foreign gifts, inheritances and trusts</li>
+          <li>More than one US state</li>
+          <li>FBARs for years with no return in scope</li>
+        </ul>
+        <p class="lede" style="font-size:.9375rem">Not included unless agreed: replies to IRS or state notices and examinations, and amended returns or years outside the engagement.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band paper" aria-labelledby="faq">
+  <div class="wrap">
+    <h2 id="faq">Questions</h2>
+    <details>
+      <summary>Why a fixed fee rather than hourly?</summary>
+      <p>You know the cost before you commit, and the questions you ask along the way don't cost extra. If something new turns up in your documents, you hear about it before any more work is done.</p>
+    </details>
+    <details>
+      <summary>Is the plan worth it if my return is simple?</summary>
+      <p>Usually not, and you'll hear that on the first call. The plan earns its fee when something is about to change: a move, a new job abroad, a pension, a sale, or a choice between the exclusion and the credit that compounds over the years.</p>
+    </details>
+    <details>
+      <summary>Do I need the retainer?</summary>
+      <p>No. A written plan is a snapshot of the law and your figures on the day it's written. The retainer keeps it current. Without it, you can ask for a single refresh when something changes.</p>
+    </details>
+    <details>
+      <summary>Why is catch-up filing priced from $5,550?</summary>
+      <p>It's three full returns, three more years of FBARs and the certification that goes with them, prepared together so the years agree with each other. The fee rises with foreign funds, companies or more accounts, and you'll see that in the quote.</p>
+    </details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <div>
+      <h2>See your price in two minutes.</h2>
+      <p>A few questions, then a starting price. The fixed quote follows in writing.</p>
+    </div>
+    <a class="btn" href="index.html#start">Get your quote</a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Jamin Burdett, CPA, licensed by the California Board of Accountancy, #141018. <a href="mailto:jamin@burdett-tax.com">jamin@burdett-tax.com</a></p>
+    <p>This site is general information, not tax advice. No client relationship is formed until an engagement letter is signed by both parties. Prices shown are starting prices for the 2026&ndash;27 filing season; your fee is confirmed in writing before any work begins.</p>
+    <p>&copy; 2026 Burdett Tax &amp; Accounting</p>
+  </div>
+</footer>
+
+</body>
+</html>
