@@ -262,17 +262,6 @@ footer p{max-width:52rem}
       </form>
     </div>
 
-    <div class="step" id="step-book">
-      <div>
-        <h2 tabindex="-1">Got it. Now pick a time.</h2>
-        <p class="sub">Fifteen minutes, no charge. You tell me the situation, and I tell you what’s involved and whether I’m the right fit.</p>
-      </div>
-      <div>
-        <a class="btn" href="https://calendar.app.google/q2CGnQ3tQDZjtSAV9" target="_blank" rel="noopener">Open my calendar</a>
-        <p class="promise" style="margin-top:.9rem">Nothing suits? I have your details and will email you within one business day.</p>
-      </div>
-    </div>
-
     <div class="step" id="step-listed">
       <div>
         <h2 tabindex="-1">You’re on the list.</h2>
@@ -383,7 +372,7 @@ footer p{max-width:52rem}
 
   /* ---- Steps follow the address, so Back works and a post can link to any step. ---- */
   var form = $('lead'), btn = $('lead-btn'), err = $('lead-err');
-  var current = null, sent = null;
+  var current = null, sent = false;
 
   function fill(key){
     var p = PATHS[key];
@@ -414,7 +403,7 @@ footer p{max-width:52rem}
     var key = location.hash.slice(1) || 'home';
     var step = PATHS[key] ? 'form' : key;
     if (key === 'you' || key === 'why') return;                 // ordinary page links
-    if ((key === 'book' || key === 'listed') && sent !== key) step = 'home';
+    if (key === 'listed' && !sent) step = 'home';
     if (!$('step-' + step)) step = 'home';
     if (PATHS[key] && current !== key) fill(key);
     current = key;
@@ -443,8 +432,9 @@ footer p{max-width:52rem}
     fetch(form.action, { method:'POST', body:new FormData(form), headers:{ 'Accept':'application/json' } })
       .then(function(r){
         if (!r.ok) throw new Error(r.status);
-        sent = p.list ? 'listed' : 'book';
-        history.replaceState(null, '', '#' + sent);
+        if (!p.list) { location.href = 'thank-you.html'; return; }   // its own page, so a lead can be counted
+        sent = true;
+        history.replaceState(null, '', '#listed');
         show(false);
       })
       .catch(function(){ err.hidden = false; err.scrollIntoView({ block:'nearest' }); })
