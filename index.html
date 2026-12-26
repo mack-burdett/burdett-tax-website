@@ -178,6 +178,7 @@ footer p{max-width:52rem}
   .opt,.btn,.card{transition:none}
 }
 </style>
+  <script type="module" crossorigin src="/assets/ad-label-C0o4_dtu.js"></script>
 </head>
 <body>
 
@@ -373,6 +374,8 @@ footer p{max-width:52rem}
   /* ---- Steps follow the address, so Back works and a post can link to any step. ---- */
   var form = $('lead'), btn = $('lead-btn'), err = $('lead-err');
   var current = null, sent = false;
+  // The label on an ad's link (?ad=expat-1), shown in the lead email's subject.
+  var ad = (new URLSearchParams(location.search).get('ad') || '').replace(/[^\w-]/g, '').slice(0, 40);
 
   function fill(key){
     var p = PATHS[key];
@@ -381,7 +384,7 @@ footer p{max-width:52rem}
     $('form-price').textContent = p.price;
     $('form-promise').textContent = p.promise;
     $('lead-path').value = key;
-    $('lead-subject').value = (p.list ? 'Checklist request: ' : 'Website lead: ') + key;
+    $('lead-subject').value = (p.list ? 'Checklist request: ' : 'Website lead: ') + key + (ad ? ' (ad: ' + ad + ')' : '');
     toggle('name-row', !p.list);
     toggle('country-row', !!p.country);
     btn.textContent = p.list ? 'Send me the checklist' : 'Next: pick a time';
